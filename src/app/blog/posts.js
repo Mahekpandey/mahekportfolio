@@ -6,6 +6,26 @@ export const BLOG_CATEGORIES = ["All", "AI", "Engineering", "Product", "Educatio
 
 export const blogPosts = [
   {
+    title: "Past Papers Are a Mountain. So I Built a Ladder.",
+    date: "November 24, 2026",
+    readTime: "9 min read",
+    category: "Education",
+    description:
+      "Every MBBS student is told to do their PYQs. Almost nobody tells them where to start. The Learning Ladder I built into Eklavya Medical — Basics, Core, Advanced — and the learning science behind putting basics first.",
+    image: "/blog/past-papers-learning-ladder.png",
+    link: "/blog/past-papers-learning-ladder",
+  },
+  {
+    title: "AI Can Out-Diagnose Doctors in a Study. Hospitals Are Buying It for Paperwork.",
+    date: "November 24, 2026",
+    readTime: "11 min read",
+    category: "AI",
+    description:
+      "Microsoft, Google, OpenAI and Apple all moved into health AI this month. I followed the money: it's going to notes, billing and insurance forms. Why that's smart engineering, what's different in India, and what builders should take from it.",
+    image: "/blog/health-ai-back-office.png",
+    link: "/blog/health-ai-back-office",
+  },
+  {
     title: "The AI World Has a Single Point of Failure. This Week, It Wobbled.",
     date: "November 13, 2026",
     readTime: "11 min read",

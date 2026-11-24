@@ -10,6 +10,20 @@ const siteUrl = configuredSiteUrl.replace(
 );
 
 const blogPosts = {
+  "past-papers-learning-ladder": {
+    title: "Past Papers Are a Mountain. So I Built a Ladder.",
+    description:
+      "Every MBBS student is told to do their PYQs. Almost nobody tells them where to start. The Learning Ladder I built into Eklavya Medical — Basics, Core, Advanced — and the learning science behind putting basics first.",
+    image: "/blog/past-papers-learning-ladder-og.png",
+    publishedTime: "2026-11-24",
+  },
+  "health-ai-back-office": {
+    title: "AI Can Out-Diagnose Doctors in a Study. Hospitals Are Buying It for Paperwork.",
+    description:
+      "Microsoft, Google, OpenAI and Apple all moved into health AI this month. I followed the money: it's going to notes, billing and insurance forms. Why that's smart engineering, what's different in India, and what builders should take from it.",
+    image: "/blog/health-ai-back-office-og.png",
+    publishedTime: "2026-11-24",
+  },
   "ai-single-point-of-failure": {
     title: "The AI World Has a Single Point of Failure. This Week, It Wobbled.",
     description:
