@@ -6,6 +6,26 @@ export const BLOG_CATEGORIES = ["All", "AI", "Engineering", "Product", "Educatio
 
 export const blogPosts = [
   {
+    title: "AI Just Discovered a New Chemical Reaction. A Chemist Still Had to Find Its Mistake.",
+    date: "December 1, 2026",
+    readTime: "6 min read",
+    category: "AI",
+    description:
+      "Google and Molecule.one let an AI plan and run chemistry experiments on robots, and it found a reaction drug makers could use. I read past the “alien science” headline — the best part is the moment it went wrong.",
+    image: "/blog/ai-discovers-chemical-reaction.png",
+    link: "/blog/ai-discovers-chemical-reaction",
+  },
+  {
+    title: "AI Can Make a Song in Seconds. Almost Nobody Is Listening.",
+    date: "November 26, 2026",
+    readTime: "6 min read",
+    category: "AI",
+    description:
+      "Tidal says 43% of new uploads are AI-made, and it's deleting millions of them — 96% were never played. The fine print, the royalty maths, the detector's dilemma, and what makes a song a song.",
+    image: "/blog/ai-music-nobody-listens.png",
+    link: "/blog/ai-music-nobody-listens",
+  },
+  {
     title: "Past Papers Are a Mountain. So I Built a Ladder.",
     date: "November 24, 2026",
     readTime: "9 min read",

@@ -10,6 +10,20 @@ const siteUrl = configuredSiteUrl.replace(
 );
 
 const blogPosts = {
+  "ai-discovers-chemical-reaction": {
+    title: "AI Just Discovered a New Chemical Reaction. A Chemist Still Had to Find Its Mistake.",
+    description:
+      "Google and Molecule.one let an AI plan and run chemistry experiments on robots, and it found a reaction drug makers could use. I read past the “alien science” headline — the best part is the moment it went wrong.",
+    image: "/blog/ai-discovers-chemical-reaction-og.png",
+    publishedTime: "2026-12-01",
+  },
+  "ai-music-nobody-listens": {
+    title: "AI Can Make a Song in Seconds. Almost Nobody Is Listening.",
+    description:
+      "Tidal says 43% of new uploads are AI-made, and it's deleting millions of them — 96% were never played. The fine print, the royalty maths, the detector's dilemma, and what makes a song a song.",
+    image: "/blog/ai-music-nobody-listens-og.png",
+    publishedTime: "2026-11-26",
+  },
   "past-papers-learning-ladder": {
     title: "Past Papers Are a Mountain. So I Built a Ladder.",
     description:
