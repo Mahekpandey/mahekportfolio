@@ -6,6 +6,16 @@ export const BLOG_CATEGORIES = ["All", "AI", "Engineering", "Product", "Educatio
 
 export const blogPosts = [
   {
+    title: "I Fixed a 4-Year-Old Bug in Chromium. My First Change Just Merged.",
+    date: "December 10, 2026",
+    readTime: "6 min read",
+    category: "Engineering",
+    description:
+      "A bug in Chromium, the code behind Google Chrome, had been open since 2022. My fix for it is my first change to get merged. What the bug was, explained without the jargon, how code gets into Chrome, and the committer friend who showed me how it's done.",
+    image: "/blog/my-first-chromium-cl-merged.png",
+    link: "/blog/my-first-chromium-cl-merged",
+  },
+  {
     title: "AI Just Discovered a New Chemical Reaction. A Chemist Still Had to Find Its Mistake.",
     date: "December 1, 2026",
     readTime: "6 min read",
