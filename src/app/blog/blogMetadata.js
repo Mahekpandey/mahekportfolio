@@ -13,7 +13,7 @@ const blogPosts = {
   "my-first-chromium-cl-merged": {
     title: "I Fixed a 4-Year-Old Bug in Chromium. My First Change Just Merged.",
     description:
-      "A bug in Chromium, the code behind Google Chrome, had been open since 2022. My fix for it is my first change to get merged. What the bug was, explained without the jargon, how code gets into Chrome, and the committer friend who showed me how it's done.",
+      "A bug in Chromium, the code behind Google Chrome, had been open since 2022. My fix for it is my first change to get merged. What the bug was, explained without the jargon, how code gets into Chrome, and the colleague who showed me how it's done.",
     image: "/blog/my-first-chromium-cl-merged-og.png",
     publishedTime: "2026-12-10",
   },

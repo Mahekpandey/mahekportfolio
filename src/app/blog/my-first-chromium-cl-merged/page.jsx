@@ -83,8 +83,12 @@ export default function FirstChromiumCLBlog() {
           <div className="space-y-6 text-[17px] leading-8 text-[#c9c5bc] sm:text-lg">
             <p>Honestly, it started because I was bored.</p>
             <p>
-              I&apos;d been watching my friend Roshan send changes to Chromium, and I kept wondering how he managed it. Chromium is the open-source code
-              behind Google Chrome. Microsoft Edge, Brave and Opera are built on it too. Billions of people use it every day.
+              Roshan is my colleague. Chromium isn&apos;t part of our jobs. It&apos;s something we do outside work, in our own time. I&apos;d been
+              watching him send changes to it, and I kept wondering how he managed it alongside everything else.
+            </p>
+            <p>
+              Chromium is the open-source code behind Google Chrome. Microsoft Edge, Brave and Opera are built on it too. Billions of people use it every
+              day.
             </p>
             <p>
               Roshan is a Chromium committer: one of the people trusted to approve code going into it. I&apos;m not. In engineering, getting code into
